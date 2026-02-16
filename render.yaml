@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: healthcare-monitoring
+    runtime: docker
+    plan: free
+    envVars:
+      - key: RENDER
+        value: "true"
+      - key: USE_SQLITE
+        value: "true"
